@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations - Fish Point Cafe & Lounge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">FISH POINT <span>CAFE & LOUNGE</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="page-banner">
+        <h1>Make a Reservation</h1>
+        <p>Reserve your table and enjoy a wonderful dining experience.</p>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="reservation-section">
+
+        <div class="reservation-container">
+
+            <h2>Book Your Table</h2>
+
+            <p>Please fill in the form below with your details.</p>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email">
+
+                <label for="date">Reservation Date</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Reservation Time</label>
+                <input type="time" id="time" name="time" required>
+
+                <label for="guests">Number of Guests</label>
+                <select id="guests" name="guests" required>
+                    <option value="">Select number of guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 or More Guests</option>
+                </select>
+
+                <label for="message">Additional Message</label>
+                <textarea id="message" name="message"
+                          placeholder="Any special requests?"></textarea>
+
+                <button type="submit">Submit Reservation</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>FISH POINT CAFE & LOUNGE</h3>
+        <p>Good Food, Great Moments.</p>
+        <p>&copy; 2026 Fish Point Cafe & Lounge. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
